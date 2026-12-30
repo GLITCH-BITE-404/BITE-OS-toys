@@ -106,6 +106,22 @@ full-screen.
 Settings include `charset`, `color`, `fps`, `mirror`, `invert`, `recformat`,
 `recdir`, `reccell`. **Needs:** ffmpeg, python-numpy, python-pillow.
 
+### `bitefx` — more effects for your desktop
+
+13 extra effects that show up in the BITE-OS style settings once it's installed.
+Hover one there and it plays on a picture of your own desktop.
+
+- **Notifications:** Burn, Old TV, Melt, Shatter
+- **Lock screen:** Warp, VHS, Circuit
+- **Unlock:** Bite, Glass, Corrupt
+- **Popups** (serpantinum): Shockwave, Sparks, Lightning
+
+![bitefx](docs/bitefx.png)
+
+Remove it and everything goes back to the normal effects. It's only shaders and a
+list of names, so there is nothing running in the background, and a broken one
+just doesn't show. Needs BITE-OS 1.1-45 or newer.
+
 ### `bitemask` — covers your face, and profiles it like you're being tracked
 
 Finds your face in the webcam feed and refuses to show it. `b` cycles how it's
