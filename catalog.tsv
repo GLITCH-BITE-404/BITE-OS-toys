@@ -8,4 +8,4 @@ bitemuseum	1.0	e05e3343916fe56cbe7a81d8d4a9fadadace3344b567e37357d607374721a2e1	
 biteprank	1.9	0bec954a9d36b9611146f50078915e6c0e8f26595fbd8d0fc17e76b8c85fa8a8	Forges a prank link that opens as something innocent, then goes off on their screen
 letterbite	1.8	e727894a787a39eb5c46034154b512f139034f3a27bedfdbb3127d2809eee242	Forges a letter that arrives sealed, and goes off on their screen when they open it
 bitewrite	4.3	8e069b9c54ea9af12c5f962aef36eaa23a0b9d1936771a35f525db57eb0975c9	A page where every letter lands like the launcher's — write, notes and code in folders, line numbers, diffs, a tabbed little browser, lyrics that play, typing speed
-bitefx	1.0	04415873a3e9f66e1bd78429d69bb5c69f47afda270d0089f46b69c04feca30f	13 extra effects for the BITE-OS style settings: fangs, lightning, VHS and more
+bitefx	1.1	7fb74b0dba9716e8637be8188873b679dfa72968dbd1d425ee5fd29bf98dcb2c	13 extra effects for the BITE-OS style settings: a ripping bite, lightning, neurons and more

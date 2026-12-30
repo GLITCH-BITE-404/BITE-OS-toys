@@ -111,16 +111,17 @@ Settings include `charset`, `color`, `fps`, `mirror`, `invert`, `recformat`,
 13 extra effects that show up in the BITE-OS style settings once it's installed.
 Hover one there and it plays on a picture of your own desktop.
 
-- **Notifications:** Burn, Old TV, Melt, Shatter
-- **Lock screen:** Warp, VHS, Circuit
-- **Unlock:** Bite, Glass, Corrupt
-- **Popups** (serpantinum): Shockwave, Sparks, Lightning
+- **Notifications:** Claws, Laser, Ink, Unroll
+- **Lock screen:** Circuit, Neurons, Storm
+- **Unlock:** Bite, Slash, Strike (opens onto your real desktop from 1.1-48)
+- **Popups** (serpantinum): Lightning, Traces, Smoke
 
 ![bitefx](docs/bitefx.png)
 
 Remove it and everything goes back to the normal effects. It's only shaders and a
 list of names, so there is nothing running in the background, and a broken one
-just doesn't show. Needs BITE-OS 1.1-45 or newer.
+just doesn't show. Needs BITE-OS 1.1-45 or newer. If you had 1.0, log out and back
+in after upgrading.
 
 ### `bitemask` — covers your face, and profiles it like you're being tracked
 
